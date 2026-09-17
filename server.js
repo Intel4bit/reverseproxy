@@ -26,6 +26,9 @@ app.use(async (req, res) => {
     }
 
     const hasBody = !["GET", "HEAD", "OPTIONS"].includes(req.method);
+
+    //logging :D
+    console.log(`[ALLOWED] ${req.method} ${target}`);
     const response = await fetch(target, {
       method: req.method,
       headers,
